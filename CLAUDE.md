@@ -82,7 +82,7 @@ aangezet, haal weg wat je niet gebruikt. Hoe je ze aanzet staat in README.md.
 | Teamoverleg | transcript van [jullie opnametool] | `/overleg-naar-taken` |
 | Chat | [Slack of Teams], kanalen [welke] | `/losse-eindjes` |
 | KPI's | [PostHog, Stripe, spreadsheet] | `/kpi-stand` |
-| Gesprekken | [Ajora of een andere opnametool met MCP] | `/gesprekken-ophalen` |
+| Gesprekken | [Ajora: telefoongesprekken, online meetings, aan tafel] | `/gesprekken-ophalen` |
 
 Takentool: [Linear, Asana, Jira, Trello, GitHub Issues], team of project [naam].
 

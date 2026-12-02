@@ -7,7 +7,7 @@ description: Haalt de verslagen van recente gesprekken (telefoon, online meeting
 
 Deze skill haalt de verslagen van je gesprekken op en zet de zakelijke als note in `Inbox/`, waar `/inbox-triage` ze verder verwerkt.
 
-Werkt met de MCP-koppeling van Ajora (zie stap 5 in `README.md`). Gebruik je een andere opnametool met een MCP-koppeling, dan blijft de werkwijze gelijk en heten de tools anders.
+Werkt met de MCP-koppeling van Ajora, die je telefoongesprekken (inkomend en uitgaand, op je eigen nummer), online meetings en gesprekken aan tafel vastlegt. Hoe je hem aanzet staat in stap 6 van `README.md`.
 
 ## Argumenten
 

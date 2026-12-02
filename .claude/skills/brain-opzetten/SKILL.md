@@ -40,11 +40,14 @@ Laat de nieuwe `CLAUDE.md` zien en vraag of het klopt. Na akkoord:
 ```bash
 git add CLAUDE.md Sales/CLAUDE.md <nieuwe of hernoemde mappen>
 git commit -m "Brain opgezet: CLAUDE.md ingevuld"
+git push
 ```
+
+Is dit de eerste keer dat de gebruiker met git werkt, leg dan in één zin uit wat je deed: de wijzigingen zijn opgeslagen en staan nu ook op GitHub.
 
 **5. Wijs de volgende stap aan**
 
-Zeg welke koppeling het snelst iets oplevert. Meestal is dat mail: een adres aanmaken kost een paar minuten en de eerste doorgestuurde mail laat meteen zien hoe het werkt. Zie stap 3 in `README.md`.
+Zeg welke koppeling het snelst iets oplevert. Meestal is dat mail: een adres aanmaken kost een paar minuten en de eerste doorgestuurde mail laat meteen zien hoe het werkt. Zie stap 4 in `README.md`.
 
 ## Grenzen
 
