@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "agentmail": {
+      "type": "http",
+      "url": "https://mcp.agentmail.to/mcp",
+      "headersHelper": "\"${CLAUDE_PROJECT_DIR:-.}/.bin/mcp-headers.sh\" AGENTMAIL_API_KEY"
+    }
+  }
+}

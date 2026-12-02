@@ -1,0 +1,16 @@
+# Secrets en lokale instellingen
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+
+# Systeembestanden
+.DS_Store
+Thumbs.db
+
+# Binaries horen in Drive of SharePoint, niet in git
+*.pdf
+*.docx
+*.xlsx
+*.pptx
+*.zip
